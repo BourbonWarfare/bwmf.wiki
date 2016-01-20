@@ -1,3 +1,1 @@
-Credits:
-AACO
-Nikkomara
+Credits: AACO, Nikkomara
