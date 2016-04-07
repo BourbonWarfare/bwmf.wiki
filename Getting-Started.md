@@ -1,3 +1,4 @@
+# Framework Setup
 All of our missions are created using our own mission framework, which is called the Bourbon Warfare Mission Framework, or **bwmf** as it will be referred to from now on. This framework contains everything we need to make our missions, such as loadouts, briefings, and more. You will want to download the framework from here: https://github.com/BourbonWarfare/bwmf
 
 You will download a folder named **bwmf-master**. I strongly recommend saving it somewhere where you can find it quickly.
@@ -10,8 +11,21 @@ Setting up a mission with the framework is relatively easy. The steps are outlin
 
 3. Rename **bwmf-master** to your desired mission name, and make sure to including the .mapname suffix. (Refer to the table below for common .mapname tags and our naming conventions.)  
 
+# Naming Your Mission the BW Way
+
+**nikko_tvt50_shutdown_v2.Zargabad**
+ 
+The first part of the name, **nikko_**, is used to denote the author. **Try to condense your name to about 4-5 letters if it’s really long.**
+
+**tvt50_** explains two things. One, it tells us that this mission is a TvT mission(team vs team, adversarial, pvp) and the number **50** means that the author **recommends** 50 players to be present for an optimal mission experience. 
+
+**shutdown_** is the mission name, self explanatory.
+
+**v2** denotes which version of the mission is being played. You want to stay in v1 for as long as you can on your local machine and try to catch as many bugs as possible. Once you are satisfied and have checked your mission thoroughly THEN upload it to the server. If your testers find issues then go to v2, etc.
+
+**.Zargabad** denotes what map this takes place on, which in this case, is Zargabad. 
+
 **Note:** This currently creates a 2D editor mission until the framework is updated to be compatible with EDEN. To make an EDEN mission follow the above steps. The main difference is you will have to open the 3D editor and open your mission through the 3D editor which will prompt you to convert the mission. You can then use that mission as a base if you would like.
 
 An important thing to note is that we use mpmissions because the missions we make are meant to be played in Multiplayer. While you can use the single player mission editor and simply export the mission to make multiplayer compatible, it’s a good habit to use mpmissions in case you would like to use extensive scripting in your future missions. It will also make it more clear if you broke something with gear because the game will crash as it will emulate being a local server.
-
 
