@@ -17,6 +17,11 @@ Setting up a mission with the framework is relatively easy. The steps are outlin
 
 **Note:** This currently creates a 2D editor mission until the framework is updated to be compatible with EDEN. To make an EDEN mission follow the above steps. The main difference is you will have to open the 3D editor and open your mission through the 3D editor which will prompt you to convert the mission. You can then use that mission as a base if you would like.
 
+1. Instead of going to Multiplayer -> New go to Editor -> 3D Editor. 
+2. Once in EDEN click Open. 
+3. Select your mission above and it will ask you to convert from 2D.
+4. Once the mission is converted, save it and then continue with Step 4 above but select 3D editor instead of 2D.
+
 # Naming Your Mission the BW Way
 
 **nikko_tvt50_shutdown_v2.Zargabad**
