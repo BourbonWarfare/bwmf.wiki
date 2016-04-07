@@ -11,16 +11,16 @@ Setting up a mission with the framework is relatively easy. The steps are outlin
 
 3. Rename **bwmf-master** to your desired mission name using our naming convention explained below. The map suffix tells arma what map your mission is on so it is the most important.  (ie - **nikko_tvt50_shutdown_v2.Zargabad**)
 
-4. Launch your game and go to Multiplayer -> New (Should be local server) -> Select Zargabad (or whichever map you selected) -> Select your mission -> Click 2d editor (3d editor requires extra steps as in the note below).  
+4. Launch your game and go to **Multiplayer -> New** (Should be local server) **->** **Select Zargabad** (or whichever map you selected) **-> Select your mission -> Click 2d editor** (3d editor requires extra steps as in the note below).  
 
 5. Once in the editor you should see multiple pre-placed units and platoons. You will work down from these to make your mission.  
 
 **Note:** This currently creates a 2D editor mission until the framework is updated to be compatible with EDEN. To make an EDEN mission follow the above steps. The main difference is you will have to open the 3D editor and open your mission through the 3D editor which will prompt you to convert the mission. You can then use that mission as a base if you would like.
 
-1. Instead of going to Multiplayer -> New go to Editor -> 3D Editor. 
-2. Once in EDEN click Open. 
+1. Instead of going to **Multiplayer -> New** go to **Editor -> 3D Editor**. 
+2. Once in EDEN click **Open**. 
 3. Select your mission above and it will ask you to convert from 2D.
-4. Once the mission is converted, save it and then continue with Step 4 above but select 3D editor instead of 2D.
+4. Once the mission is converted, save it and then continue with Step 4 above but select **3D editor** instead of 2D.
 
 # Naming Your Mission the BW Way
 
