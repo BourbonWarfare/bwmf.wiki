@@ -13,7 +13,7 @@ Setting up a mission with the framework is relatively easy. The steps are outlin
 
 4. Launch your game and go to **Multiplayer -> New** (Should be local server) **->** **Select Zargabad** (or whichever map you selected) **-> Select your mission -> Click 2d editor** (3d editor requires extra steps as in the note below).  
 
-5. Once in the editor you should see multiple pre-placed units and platoons. You will work down from these to make your mission.  
+5. Once in the editor you should see multiple pre-placed units and platoons. You will work down from these to make your mission, but at this point you have setup the framework and are ready to make a mission!
 
 **Note:** This currently creates a 2D editor mission until the framework is updated to be compatible with EDEN. To make an EDEN mission follow the above steps. The main difference is you will have to open the 3D editor and open your mission through the 3D editor which will prompt you to convert the mission. You can then use that mission as a base if you would like.
 
