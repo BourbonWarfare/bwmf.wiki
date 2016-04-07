@@ -2,7 +2,8 @@ All of our missions are created using our own mission framework, which is called
 
 You will download a folder named bwmf.master. I strongly recommend saving it somewhere where you can find it quickly.
 
-Setting up a mission with the framework is relatively easy. The steps are outlined here:
+Setting up a mission with the framework is relatively easy. The steps are outlined here:  
+
 1. Copy the bwmf-master folder.
 
 2. Go into the mpmissions folder (Located in My Documents\Arma 3 - Other Profiles\YOURNAME) and paste the copied bwmf folder.  
