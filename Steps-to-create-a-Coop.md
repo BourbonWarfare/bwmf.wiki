@@ -1,10 +1,11 @@
 # Mission setup stuff
 to be written
 # Spawning units to the headless client
-### Using POTATO: HC prebuild units
+### Using POTATO: HC prebuilt units
 When to use this: If you want to place a generic group/vehicle in a general place, to be maneuvered later by zeus.
 
 How to use this: In the 3DEN editor, go to the modules tab and look for the categories labeled like "POTATO HC: East". When you open this category there should be a decent sized list of units/groups you can set down. When you place the module down, there should be a generic "logic" icon placed on the map. When you load this mission, the module will spawn the selected group/unit at that position.
+
 ### Using POTATO: HC garrisoning
 When to use this: If you need units it occupy buildings in a town, this module is for you
 
