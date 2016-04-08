@@ -1,7 +1,7 @@
 # Zeus's intent
 to be written
 # Spawning units to the headless client
-### Using POTATO: HC prebuild units
+### Using POTATO: HC prebuilt units
 When to use this: If you want to place a generic group/vehicle in a general place, to be maneuvered later.
 
 How to use this: In the Zeus screen, go to the modules tab and look for the categories labeled like "POTATO HC: East". When you open this category there should be a decent sized list of units/groups you can set down. When you place the module down, a group/unit should be spawned at that location.
