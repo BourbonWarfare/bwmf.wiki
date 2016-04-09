@@ -1,1 +1,1 @@
-Credits: AACO, Nikkomara, CraneSong, Zerith
+Credits: AACO, Nikkomara, Zerith
