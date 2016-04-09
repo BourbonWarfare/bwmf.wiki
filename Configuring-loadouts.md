@@ -28,3 +28,7 @@ The "sub" loadout files are in the "Loadouts" folder. Each file has the followin
 10. `attachments[] = {"weapon_attachment_class_name"};` Tries to add all the attachments to the main weapon/pistol. Not random, if there's two scopes, it will only add the last scope.
 11. `launchers[] = {"launcher_class_name"};` Randomly selects a launcher from the array to add to the unit
 12. `secondaryAttachments[] = {"launcher_attachment_class_name"};` Tries to add all the attachments to the launcher. Not random, if there's two scopes, it will only add the last scope.
+
+"But AACO" you say, "Most of these sub classes don't have the above attributes". Well there's two reasons for that. One, the class may not have/need the attribute (your rifleman doesn't need a launcher). Second:
+
+### Class inheritance
