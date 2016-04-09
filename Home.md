@@ -9,9 +9,14 @@ ___
  * [Using garrisoning] (https://github.com/BourbonWarfare/bwmf/wiki/Steps-to-create-a-Coop#using-potato-hc-garrisoning)
  * [Sending placed groups to HC] (https://github.com/BourbonWarfare/bwmf/wiki/Steps-to-create-a-Coop#using-potato-hc-send-group-to-hc)
 
-#### How to: zeus a Coop
+#### [How to: zeus a Coop] (https://github.com/BourbonWarfare/bwmf/wiki/How-to-zeus)
 * [Placing units to spawn on the headless client](https://github.com/BourbonWarfare/bwmf/wiki/How-to-zeus#spawning-units-to-the-headless-client)
  * [Using prebuilt groups] (https://github.com/BourbonWarfare/bwmf/wiki/How-to-zeus#using-potato-hc-prebuilt-units)
+ * [Using the Create-A-Group module] (https://github.com/BourbonWarfare/bwmf/wiki/How-to-zeus#using-potato-hc-create-a-group)
+ * [Using the Spawn-A-Vic module] (https://github.com/BourbonWarfare/bwmf/wiki/How-to-zeus#using-potato-hc-spawn-a-vic)
+ * [Using garrisoning] (https://github.com/BourbonWarfare/bwmf/wiki/How-to-zeus#using-potato-hc-garrisoning)
+ * [Using Ares reinforcements] (https://github.com/BourbonWarfare/bwmf/wiki/How-to-zeus#using-ares-reinforce)
+ * [Sending groups to HC] (https://github.com/BourbonWarfare/bwmf/wiki/How-to-zeus#using-potato-hc-send-group-to-hc)
 
 #### Steps to publish your mission
 #### Helpful code snippets / functions
