@@ -10,7 +10,7 @@ The "main" loadout file to look at is the "CfgLoadouts.hpp" In this file you can
 #include "Loadouts\blu_us_m4_ucp.hpp"            // (Active)   US: M4 - Gray/Green
 // #include "Loadouts\blu_us_m4_ocp.hpp"         // (Inactive) US: M4 - Tan
 ```
-**IF THE ACTIVE FILES DON'T EXISTS, THE MISSION WILL CRASH THE SERVER ON MISSION LOAD**
+**IF THE ACTIVE FILES DON'T EXIST, THE MISSION WILL CRASH THE SERVER ON MISSION LOAD**
 
 Note: the "common" loadout file has a bunch of common defines/helper macros that allow us to reduce duplication in each of the sub loadout files. Here you can change medical supplies, change leader tools, and change the base soldier level tools.
 
