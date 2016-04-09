@@ -59,3 +59,4 @@ Above we got the technical setup, this second will go over the steps to customiz
 6. Pull the rifle/magazines from the arsenal export and insert them into the appropriate defines.
 7. Get the uniform/vest/head gear/backpack and put them into the correct attributes in the rifleman class.
 8. Rinse/repeat for the base carbine man, the AR and any specialist units you want configured.
+9. Test and make sure the loadouts are correct and configured how you wanted.
