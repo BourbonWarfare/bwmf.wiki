@@ -1,5 +1,6 @@
-# Zeus's intent
-to be written
+# Zeus's Intent
+The purpose of a Zeus, much like a conductor - is to guide and shape the encounters of a mission in a way that feels organic and spontaneous.  Playing to "win" is not the objective of the Zeus - creating interesting and dynamic fun for the most amount of people is the name of the game.  Give challenge to your players without overwhelming them, and keep in mind the little immersive sensibilities like not spawning units in line of sight of players that help the experience of a mission.
+
 # Spawning units to the headless client
 ### Using POTATO: HC prebuilt units
 When to use this: If you want to place a generic group/vehicle in a general place, to be maneuvered later.
