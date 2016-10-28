@@ -44,7 +44,7 @@ At the end of the unit sub-classes, you'll see a "fallback" class. If `useFallba
 Above we got the technical setup, this second will go over the steps to customize a loadout.
 
 1. Open up a loadout file in any text editor, and open up a new blank file in any text editor.
-2. Loadout A3 and go to the arsenal.
+2. Loadup A3 and go to the arsenal.
 3. Setup a rifleman for the loadout you want
  * Add whatever uniform you want
  * Add whatever vest you want
