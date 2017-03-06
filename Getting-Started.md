@@ -1,3 +1,10 @@
+## Mission-making Overview:
+1. Framework Setup
+2. Make your mission
+3. Test your mission by yourself via the checklist
+4. Post your mission in the [Finished Missions](http://forums.bourbonwarfare.com/viewforum.php?f=30) forums and ask at least 2 others to test and sign-off on your mission. It is your responsbility to find testers. Do not expect others to test for you.
+5. Only once the mission is approved upload it to wwww.bourbonwarfare.com/missions
+
 ## Framework Setup
 All of our missions are created using our own mission framework, which is called the Bourbon Warfare Mission Framework, or **bwmf** as it will be referred to from now on. This framework contains everything we need to make our missions, such as loadouts, briefings, and more. You will want to download the framework from here: https://github.com/BourbonWarfare/bwmf
 
