@@ -1,4 +1,4 @@
-# Framework Setup
+## Framework Setup
 All of our missions are created using our own mission framework, which is called the Bourbon Warfare Mission Framework, or **bwmf** as it will be referred to from now on. This framework contains everything we need to make our missions, such as loadouts, briefings, and more. You will want to download the framework from here: https://github.com/BourbonWarfare/bwmf
 
 You will download a folder named **bwmf-master**. I strongly recommend downloading it for every new mission, as it gets updated on a semi-frequent basis.
@@ -15,7 +15,7 @@ Setting up a mission with the framework is relatively easy. The steps are outlin
 
 5. Once in the editor you should see multiple pre-placed units and platoons. You will work down from these to make your mission, but at this point you have setup the framework and are ready to make a mission!
 
-# Naming Your Mission the BW Way
+## Naming Your Mission the BW Way
 
 **nikko_tvt50_shutdown_v2.Zargabad**
  
