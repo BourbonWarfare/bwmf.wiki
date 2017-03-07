@@ -2,7 +2,7 @@
 1. Framework Setup
 2. Make your mission
 3. Test your mission by yourself via the [mission-maker checklist](https://forums.bourbonwarfare.com/viewtopic.php?f=8&t=562) and the [Mission Tester Checklist](https://forums.bourbonwarfare.com/viewtopic.php?f=8&t=2608)
-4. Post your mission in the [Finished Missions](http://forums.bourbonwarfare.com/viewforum.php?f=30) forums and ask at least 2 others to test and sign-off on your mission. It is your responsbility to find testers. Do not expect others to test for you.
+4. Post your mission in the [Finished Missions](http://forums.bourbonwarfare.com/viewforum.php?f=30) forums and ask at least 2 others to test and sign-off on your mission. It is your responsibility to find testers. Do not expect others to test for you.
 5. Only once the mission is approved upload it to www.bourbonwarfare.com/missions
 
 ## Framework Setup
