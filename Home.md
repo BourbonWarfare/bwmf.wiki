@@ -8,7 +8,7 @@ ___
 * [Fallback class] (https://github.com/BourbonWarfare/bwmf/wiki/Configuring-loadouts#fallback-class)
 * [Customize loadouts] (https://github.com/BourbonWarfare/bwmf/wiki/Configuring-loadouts#steps-to-customize-loadouts)
 
-#### Steps to create a TvT
+#### [Steps to create a TvT] (https://github.com/BourbonWarfare/bwmf/wiki/Steps-to-Create-a-TvT)
 #### [Steps to create a Coop] (https://github.com/BourbonWarfare/bwmf/wiki/Steps-to-create-a-Coop)
 * [Placing units to spawn on the headless client] (https://github.com/BourbonWarfare/bwmf/wiki/Steps-to-create-a-Coop#spawning-units-to-the-headless-client):
  * [Using prebuilt groups] (https://github.com/BourbonWarfare/bwmf/wiki/Steps-to-create-a-Coop#using-potato-hc-prebuilt-units)
