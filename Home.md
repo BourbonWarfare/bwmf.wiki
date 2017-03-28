@@ -12,8 +12,8 @@ ___
 #### [Steps to create a Coop](https://github.com/BourbonWarfare/bwmf/wiki/Steps-to-create-a-Coop)
 * [Placing units to spawn on the headless client](https://github.com/BourbonWarfare/bwmf/wiki/Steps-to-create-a-Coop#spawning-units-to-the-headless-client):
  * [Using prebuilt groups](https://github.com/BourbonWarfare/bwmf/wiki/Steps-to-create-a-Coop#using-potato-hc-prebuilt-units)
- * [Using garrisoning] (https://github.com/BourbonWarfare/bwmf/wiki/Steps-to-create-a-Coop#using-potato-hc-garrisoning)
- * [Sending placed groups to HC] (https://github.com/BourbonWarfare/bwmf/wiki/Steps-to-create-a-Coop#using-potato-hc-send-group-to-hc)
+ * [Using garrisoning](https://github.com/BourbonWarfare/bwmf/wiki/Steps-to-create-a-Coop#using-potato-hc-garrisoning)
+ * [Sending placed groups to HC](https://github.com/BourbonWarfare/bwmf/wiki/Steps-to-create-a-Coop#using-potato-hc-send-group-to-hc)
 
 #### [How to: zeus a Coop](https://github.com/BourbonWarfare/bwmf/wiki/How-to-zeus)
 * [Placing units to spawn on the headless client](https://github.com/BourbonWarfare/bwmf/wiki/How-to-zeus#spawning-units-to-the-headless-client)
