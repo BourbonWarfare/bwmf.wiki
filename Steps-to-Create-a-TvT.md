@@ -7,6 +7,8 @@ From here you delete the sides you don’t want to use. For example, the followi
 **IMPORTANT: DON’T DELETE THE ACE MODULES. **
 
 *Note: "Russian Opfor" is the MSV Template, not exclusively Russian*
+
+
 ![](http://i.imgur.com/4qIVN5S.png)
 
 The image above shows where I think the rough starts for BLUFOR and INDFOR will be. Note that I have not done anything with the groups themselves; they have just been placed where I wanted them to be.
