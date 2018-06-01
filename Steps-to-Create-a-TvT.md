@@ -5,7 +5,7 @@ Now that we have the mission folder set up, now it’s time to actually make the
 From here you delete the sides you don’t want to use. For example, the following example will be pitting BLUFOR vs INDFOR, so we can delete the civilians and all opfor units. This is easier than adding what you need. You just delete what you don’t want.
 
 **IMPORTANT: DON’T DELETE THE ACE MODULES. **
-
+*Note: "Russian Opfor" is the MSV Template, not exclusively Russian*
 ![](http://i.imgur.com/4qIVN5S.png)
 
 The image above shows where I think the rough starts for BLUFOR and INDFOR will be. Note that I have not done anything with the groups themselves; they have just been placed where I wanted them to be.
@@ -14,7 +14,7 @@ Now let’s start by ‘trimming the fat’ so to say. What assets do you want y
 
 ![](http://i.imgur.com/UhwGtQa.png)
 
-A): I’ve added extra trucks for BLUFOR, and removed the Hunter vics.
+A): I’ve added trucks for BLUFOR.
 B): I’ve reduced the standard infantry count from six squads down to three.
 C): Every weapons team except for MMG has been removed because there isn’t any real threat that would necessitate other weapons teams.
 D): Only 1st Platoon Leader and his medic + Sergeant are left now, due to the fact that there are not that many forces to require splitting up the leadership.
