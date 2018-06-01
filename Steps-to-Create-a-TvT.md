@@ -5,6 +5,7 @@ Now that we have the mission folder set up, now it’s time to actually make the
 From here you delete the sides you don’t want to use. For example, the following example will be pitting BLUFOR vs INDFOR, so we can delete the civilians and all opfor units. This is easier than adding what you need. You just delete what you don’t want.
 
 **IMPORTANT: DON’T DELETE THE ACE MODULES. **
+
 *Note: "Russian Opfor" is the MSV Template, not exclusively Russian*
 ![](http://i.imgur.com/4qIVN5S.png)
 
