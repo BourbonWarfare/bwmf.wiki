@@ -8,14 +8,14 @@ ___
 * [Fallback class](https://github.com/BourbonWarfare/bwmf/wiki/Configuring-loadouts#fallback-class)
 * [Customize loadouts](https://github.com/BourbonWarfare/bwmf/wiki/Configuring-loadouts#steps-to-customize-loadouts)
 
-#### [Steps to create a TvT](https://github.com/BourbonWarfare/bwmf/wiki/Steps-to-Create-a-TvT)
-#### [Steps to create a Coop](https://github.com/BourbonWarfare/bwmf/wiki/Steps-to-create-a-Coop)
+#### [Creating a TvT](https://github.com/BourbonWarfare/bwmf/wiki/Steps-to-Create-a-TvT)
+#### [Creating a Coop](https://github.com/BourbonWarfare/bwmf/wiki/Steps-to-create-a-Coop)
 * [Placing units to spawn on the headless client](https://github.com/BourbonWarfare/bwmf/wiki/Steps-to-create-a-Coop#spawning-units-to-the-headless-client):
  * [Using prebuilt groups](https://github.com/BourbonWarfare/bwmf/wiki/Steps-to-create-a-Coop#using-potato-hc-prebuilt-units)
  * [Using garrisoning](https://github.com/BourbonWarfare/bwmf/wiki/Steps-to-create-a-Coop#using-potato-hc-garrisoning)
  * [Sending placed groups to HC](https://github.com/BourbonWarfare/bwmf/wiki/Steps-to-create-a-Coop#using-potato-hc-send-group-to-hc)
 
-#### [How to: zeus a Coop](https://github.com/BourbonWarfare/bwmf/wiki/How-to-zeus)
+#### [Zeusing a Coop](https://github.com/BourbonWarfare/bwmf/wiki/How-to-zeus)
 * [Placing units to spawn on the headless client](https://github.com/BourbonWarfare/bwmf/wiki/How-to-zeus#spawning-units-to-the-headless-client)
  * [Using prebuilt groups](https://github.com/BourbonWarfare/bwmf/wiki/How-to-zeus#using-potato-hc-prebuilt-units)
  * [Using the Create-A-Group module](https://github.com/BourbonWarfare/bwmf/wiki/How-to-zeus#using-potato-hc-create-a-group)
@@ -24,5 +24,7 @@ ___
  * [Using Ares reinforcements](https://github.com/BourbonWarfare/bwmf/wiki/How-to-zeus#using-ares-reinforce)
  * [Sending groups to HC](https://github.com/BourbonWarfare/bwmf/wiki/How-to-zeus#using-potato-hc-send-group-to-hc)
 
-#### Steps to publish your mission
+#### Finalizing your mission
+#### Testing your mission
+#### Publishing your mission
 #### Helpful code snippets / functions
