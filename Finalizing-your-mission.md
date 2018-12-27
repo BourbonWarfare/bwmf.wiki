@@ -14,3 +14,11 @@ To change the mission description that is visible during slotting, go to Attribu
 ![](https://i.imgur.com/nw4o5mv.jpg)
 
 The Summary text field is also where you set up your ratio. If the first thing in this text field is a valid ratio, it will automatically be set up on the slotting screen. However if any text is placed before the ratio in the description, the ratio will not display properly.
+
+To change the name of your mission on the loading screen go to your mission folder and open up the file description.ext in any text editor. In there you will find this line:
+
+onLoadName = "*** Insert mission name here. ***";
+
+Simple replace the text inside the quotation marks with the name of your mission.
+
+![](https://i.imgur.com/egzi9A0.jpg)
