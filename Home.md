@@ -24,7 +24,7 @@ ___
  * [Using Ares reinforcements](https://github.com/BourbonWarfare/bwmf/wiki/How-to-zeus#using-ares-reinforce)
  * [Sending groups to HC](https://github.com/BourbonWarfare/bwmf/wiki/How-to-zeus#using-potato-hc-send-group-to-hc)
 
-#### Finalizing your mission
+#### [Finalizing your mission](https://github.com/BourbonWarfare/bwmf/wiki/Finalizing-your-mission)
 #### Testing your mission
 #### Publishing your mission
 #### Helpful code snippets / functions
