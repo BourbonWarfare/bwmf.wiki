@@ -12,3 +12,5 @@ To change the mission description that is visible during slotting, go to Attribu
 
 ![](https://i.imgur.com/P1MMe8H.jpg)
 ![](https://i.imgur.com/nw4o5mv.jpg)
+
+The Summary text field is also where you set up your ratio. If the first thing in this text field is a valid ratio, it will automatically be set up on the slotting screen. However if any text is placed before the ratio in the description, the ratio will not display properly.
