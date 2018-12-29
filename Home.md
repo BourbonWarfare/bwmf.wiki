@@ -25,6 +25,10 @@ ___
  * [Sending groups to HC](https://github.com/BourbonWarfare/bwmf/wiki/How-to-zeus#using-potato-hc-send-group-to-hc)
 
 #### [Finalizing your mission](https://github.com/BourbonWarfare/bwmf/wiki/Finalizing-your-mission)
-#### Testing your mission
+#### [Testing your mission](https://github.com/BourbonWarfare/bwmf/wiki/Testing-your-mission)
+* [Testing by yourself](#### [Configuring Loadouts](https://github.com/BourbonWarfare/bwmf/wiki/Configuring-loadouts)
+* [File setup](https://github.com/BourbonWarfare/bwmf/wiki/Configuring-loadouts#file-setup)
+* [Class inheritance](https://github.com/BourbonWarfare/bwmf/wiki/Configuring-loadouts#class-inheritance))
+* [Letting others test it](Letting others test it)
 #### Publishing your mission
 #### Helpful code snippets / functions
