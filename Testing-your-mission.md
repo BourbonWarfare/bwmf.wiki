@@ -26,3 +26,17 @@ When the file browser opens up, hit the upload button(the one with the arrow poi
 
 ![](https://lh5.googleusercontent.com/sAU3LWPj61MgDRQirbLxepsk5VaWJpqHnlKFR0TmD2E1OYtODwGK6t2qqfvCirYbRLrUIiBSSTmwKU1ps5rETbOVOQydtTEBIGCbsWD7)
 
+After you make sure your mission got on the server correctly, make a post about it on the Finished Missions forum.
+
+[Finished Missions Forum](https://forums.bourbonwarfare.com/viewforum.php?f=30)
+
+After two people have testing your mission and have signed off on the thread for it, post your mission on our mission list and it's ready for play!
+
+[Mission List](http://bourbonwarfare.com/missions/)
+
+
+### Testing missions on the server
+
+[A list of commands to set the server up for testing can be found here.](https://community.bistudio.com/wiki/Multiplayer_Server_Commands)
+
+Or simply type "#vote admin (yourname)" to give yourself admin powers, and then type "#missions" to pull up the mission select screen.
