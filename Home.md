@@ -26,9 +26,7 @@ ___
 
 #### [Finalizing your mission](https://github.com/BourbonWarfare/bwmf/wiki/Finalizing-your-mission)
 #### [Testing your mission](https://github.com/BourbonWarfare/bwmf/wiki/Testing-your-mission)
-* [Testing by yourself](#### [Configuring Loadouts](https://github.com/BourbonWarfare/bwmf/wiki/Configuring-loadouts)
-* [File setup](https://github.com/BourbonWarfare/bwmf/wiki/Configuring-loadouts#file-setup)
-* [Class inheritance](https://github.com/BourbonWarfare/bwmf/wiki/Configuring-loadouts#class-inheritance))
+* [Testing by yourself](https://github.com/BourbonWarfare/bwmf/wiki/Testing-your-mission#testing-by-yourself)
 * [Letting others test it](https://github.com/BourbonWarfare/bwmf/wiki/Testing-your-mission#letting-others-test-it)
 #### Publishing your mission
 #### Helpful code snippets / functions
