@@ -28,5 +28,4 @@ ___
 #### [Testing your mission](https://github.com/BourbonWarfare/bwmf/wiki/Testing-your-mission)
 * [Testing by yourself](https://github.com/BourbonWarfare/bwmf/wiki/Testing-your-mission#testing-by-yourself)
 * [Letting others test it](https://github.com/BourbonWarfare/bwmf/wiki/Testing-your-mission#letting-others-test-it)
-#### Publishing your mission
 #### Helpful code snippets / functions
