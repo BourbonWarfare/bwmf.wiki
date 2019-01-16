@@ -7,6 +7,10 @@ In order to change map conditions such as weather and time of day, you can do so
 
 ![](https://i.imgur.com/yaubeZa.jpg)
 
+Also through this menu you can change what phase the moon is in. This gives you control over how dark your nights are.
+
+![](https://i.imgur.com/UicyXnb.jpg)
+
 
 To change the mission description that is visible during slotting, go to Attributes > Multiplayer > Summary. Whatever you type into this box will be visible during slotting.
 
