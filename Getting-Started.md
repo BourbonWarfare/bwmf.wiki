@@ -14,7 +14,7 @@ Setting up a mission with the framework is relatively easy. The steps are outlin
 
 1. Copy the **bwmf-master** folder.
 
-2. Go into the **mpmissions** folder (Located in My Documents\Arma 3 - Other Profiles\YOURNAME) and paste the copied bwmf folder.  
+2. Go into the **mpmissions** folder (Located at My Documents\Arma 3\mpmissions) and paste the copied bwmf folder.  
 
 3. Rename **bwmf-master** to your desired mission name using our naming convention explained below. The map suffix tells arma what map your mission is on so it is the most important.  (ie - **nikko_tvt50_shutdown_v2.Zargabad**)
 
